@@ -1,0 +1,1 @@
+### Process credit: https://www.simpleorientedarchitecture.com/how-to-identify-god-class-using-ndepend/
